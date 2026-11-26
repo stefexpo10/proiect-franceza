@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mes passions : jeux vidéo & courses auto</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas><div id="bar"></div><nav id="dots" aria-label="Sections"></nav><div id="spd"><b id="sp">0</b> km/h</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="pad" viewBox="0 0 64 64"><path fill="currentColor" d="M18 18h28c7 0 11 6 13 16l2 10c1 6-3 10-8 10-4 0-6-2-9-6H20c-3 4-5 6-9 6-5 0-9-4-8-10l2-10c2-10 6-16 13-16z"/><g fill="#0a0818"><rect x="14" y="27" width="4" height="12" rx="1"/><rect x="10" y="31" width="12" height="4" rx="1"/><circle cx="42" cy="28" r="2.5"/><circle cx="48" cy="34" r="2.5"/><circle cx="36" cy="34" r="2.5"/><circle cx="42" cy="40" r="2.5"/></g></symbol>
+<symbol id="car" viewBox="0 0 64 64"><path fill="currentColor" d="M6 40l4-9c1-2 3-3 5-3h8l7-8c1-1 3-2 5-2h8c3 0 5 1 6 3l5 9c3 1 6 3 6 7v3c0 1-1 2-2 2h-4a6 6 0 0 0-12 0H24a6 6 0 0 0-12 0H8c-1 0-2-1-2-2z"/><g fill="#0a0818"><circle cx="18" cy="46" r="4"/><circle cx="50" cy="46" r="4"/><path d="M30 20l-5 8h14l-4-8zM43 20l4 8h6l-3-6c-1-1-2-2-4-2z"/></g></symbol>
+<symbol id="wheel" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="5"><circle cx="32" cy="32" r="26"/><circle cx="32" cy="32" r="6" fill="currentColor"/><path d="M6 32h20M38 32h20M32 38v20"/></g></symbol>
+<symbol id="cup" viewBox="0 0 64 64"><path fill="currentColor" d="M18 8h28v14c0 9-6 15-14 15S18 31 18 22zM14 12h-6c0 10 4 14 10 15v-5c-3-1-4-4-4-10zm36 0h6c0 10-4 14-10 15v-5c3-1 4-4 4-10zM29 36h6v8h8v6H21v-6h8z"/></symbol>
+<symbol id="flag" viewBox="0 0 64 64"><path fill="currentColor" d="M12 6h4v54h-4zM18 8h34v26H18z"/><g fill="#0a0818"><rect x="18" y="8" width="8.5" height="6.5"/><rect x="35" y="8" width="8.5" height="6.5"/><rect x="26.5" y="14.5" width="8.5" height="6.5"/><rect x="43.5" y="14.5" width="8.5" height="6.5"/><rect x="18" y="21" width="8.5" height="6.5"/><rect x="35" y="21" width="8.5" height="6.5"/><rect x="26.5" y="27.5" width="8.5" height="6.5"/><rect x="43.5" y="27.5" width="8.5" height="6.5"/></g></symbol>
+<symbol id="globe" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="4"><circle cx="32" cy="32" r="24"/><ellipse cx="32" cy="32" rx="10" ry="24"/><path d="M8 32h48M12 19h40M12 45h40"/></g></symbol>
+<symbol id="users" viewBox="0 0 64 64"><g fill="currentColor"><circle cx="22" cy="22" r="9"/><circle cx="44" cy="24" r="7"/><path d="M4 54c0-11 8-18 18-18s18 7 18 18zM40 40c9-1 20 3 20 14H44c0-5-1-10-4-14z"/></g></symbol>
+<symbol id="bolt" viewBox="0 0 64 64"><path fill="currentColor" d="M36 4L12 36h16l-4 24 28-34H35z"/></symbol>
+</defs>
+</svg>
+
+<!-- 1 -->
+<section>
+  <svg class="ico"><use href="#pad"/></svg>
+  <div class="n">PROJET DE FRANÇAIS</div>
+  <h1>Jeux vidéo<br>&amp; courses auto</h1>
+  <p>Bienvenue dans mon univers : deux passions, une seule envie, aller toujours plus vite.</p>
+  <p><strong style="color:#fff">Stefan</strong> · Classe de 8A</p>
+  <div class="hint">↓ Fais défiler</div>
+</section>
+
+<!-- 2 -->
+<section>
+  <div class="panel r">
+    <div class="n">01 · PRÉSENTATION</div>
+    <h2>Qui suis-je ?</h2>
+    <p>Je m’appelle Stefan et j’ai 14 ans. Dans mon temps libre, j’adore jouer aux jeux vidéo, surtout à Gran Turismo, et regarder les courses de Formule 1.</p>
+    <p>Aujourd’hui, je vous présente mes deux passions et pourquoi elles comptent autant pour moi.</p>
+  </div>
+</section>
+
+<!-- 3 -->
+<section>
+  <div class="r">
+    <svg class="ico"><use href="#pad"/></svg>
+    <div class="n">02 · PASSION N°1</div>
+    <h2>Les jeux vidéo</h2>
+    <p>Pour moi, un jeu vidéo, c’est bien plus qu’un simple divertissement : c’est un monde à explorer, des défis à relever et des moments à partager avec mes amis.</p>
+  </div>
+</section>
+
+<!-- 4 -->
+<section>
+  <div class="r"><div class="n">03 · MES GENRES</div><h2>Mes types de jeux préférés</h2></div>
+  <div class="grid r">
+    <div class="card"><svg><use href="#car"/></svg><h3>Course</h3><p>Vitesse, trajectoires et records à battre.</p></div>
+    <div class="card"><svg><use href="#globe"/></svg><h3>Aventure</h3><p>Des histoires immenses et des mondes ouverts.</p></div>
+    <div class="card"><svg><use href="#users"/></svg><h3>Multijoueur</h3><p>Jouer ensemble, en équipe ou les uns contre les autres.</p></div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section>
+  <div class="r"><div class="n">04 · POURQUOI ?</div><h2>Ce que j’aime dans le jeu</h2></div>
+  <div class="grid r">
+    <div class="card"><svg><use href="#cup"/></svg><h3>Le défi</h3><p>Progresser, réussir un niveau difficile, battre mon score.</p></div>
+    <div class="card"><svg><use href="#users"/></svg><h3>L’amitié</h3><p>Retrouver mes amis en ligne et jouer ensemble.</p></div>
+    <div class="card"><svg><use href="#bolt"/></svg><h3>L’évasion</h3><p>Me détendre et vivre des aventures incroyables.</p></div>
+  </div>
+</section>
+
+<!-- 6 -->
+<section>
+  <div class="r">
+    <svg class="ico"><use href="#car"/></svg>
+    <div class="n">05 · PASSION N°2</div>
+    <h2>Les courses de voitures</h2>
+    <p>Le bruit des moteurs, la vitesse, la précision du pilotage : les courses automobiles me fascinent. Chaque virage compte, chaque seconde aussi !</p>
+  </div>
+</section>
+
+<!-- 7 -->
+<section>
+  <div class="r"><div class="n">06 · SUR CONSOLE &amp; PC</div><h2>Mes jeux de course</h2></div>
+  <div class="grid r">
+    <div class="card"><svg><use href="#wheel"/></svg><h3>Formule 1</h3><p>Les jeux officiels de F1 : piloter une vraie monoplace !</p></div>
+    <div class="card"><svg><use href="#car"/></svg><h3>Gran Turismo ⭐</h3><p>Mon jeu préféré ! Une simulation très réaliste de la conduite.</p></div>
+    <div class="card"><svg><use href="#bolt"/></svg><h3>Need for Speed</h3><p>Des poursuites et de l’adrénaline en ville.</p></div>
+    
+  </div>
+</section>
+
+<!-- 8 -->
+<section>
+  <div class="r"><div class="n">07 · DANS LA VRAIE VIE</div><h2>Le sport automobile</h2></div>
+  <div class="grid r">
+    <div class="card"><svg><use href="#flag"/></svg><h3>Formule 1 ⭐</h3><p>Ma course préférée : les monoplaces les plus rapides du monde.</p></div>
+    <div class="card"><svg><use href="#globe"/></svg><h3>Rallye</h3><p>Boue, neige, asphalte : piloter sur tous les terrains.</p></div>
+    <div class="card"><svg><use href="#cup"/></svg><h3>24 Heures du Mans</h3><p>Une course d’endurance mythique, en France !</p></div>
+  </div>
+</section>
+
+<!-- 9 -->
+<section>
+  <div class="panel r">
+    <svg class="ico"><use href="#wheel"/></svg>
+    <div class="n">08 · LE LIEN</div>
+    <h2>Quand les deux se rencontrent</h2>
+    <p>Grâce aux simulateurs, au volant et à l’e-sport, les jeux vidéo permettent de vivre les sensations des pilotes. Certains champions de course ont même commencé sur console !</p>
+  </div>
+</section>
+
+<!-- Quiz -->
+<section>
+  <div class="panel r" style="width:100%">
+    <div class="n">QUIZ</div>
+    <h2>Me connais-tu bien ?</h2>
+    <div id="qq"></div>
+  </div>
+</section>
+
+<!-- 10 -->
+<section>
+  <div class="r">
+    <svg class="ico"><use href="#cup"/></svg>
+    <div class="n">09 · CONCLUSION</div>
+    <h1>Merci !</h1>
+    <p>Jeux vidéo et courses auto m’apprennent la concentration, la persévérance et l’esprit d’équipe. Ce sont deux passions qui me font avancer, à toute vitesse !</p>
+    <p>Avez-vous des questions ?</p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
